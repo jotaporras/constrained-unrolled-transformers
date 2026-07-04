@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "constrained_trf_unrolling_language"
+version = "0.1"
+description = "A package for constrained transformer unrolling language"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "transformers",
+    "datasets",
+    "tqdm",
+    "numpy",
+    "wandb",
+    "pytorch-lightning",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "flake8",
+    "isort",
+    "jupyter",
+    "ipython",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/constrained_trf_unrolling_language"]
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
+multi_line_output = 3

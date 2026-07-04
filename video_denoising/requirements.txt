@@ -1,0 +1,14 @@
+torch
+torchvision
+transformers
+numpy
+scipy
+opencv-python
+matplotlib
+seaborn
+tqdm
+PyYAML
+wandb
+ipython
+jupyterlab
+black

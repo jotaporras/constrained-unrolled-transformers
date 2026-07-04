@@ -1,0 +1,44 @@
+# Training hyper-params
+log_path: 'log/'
+num_epoch: 100
+display_each: 1
+save_each: 10
+lr: 0.0003
+lr_dual: 0.00001
+batch_size: 32
+weight_decay: 0.000
+constrained: true
+seed: 2018
+
+# Network architecture
+model: dust
+num_features: 256
+num_hidden: 1024
+num_layers: 3
+time_steps: 20
+compression_factor: 3
+diff_D: false
+
+# Constraint parameters
+alpha: 1.0
+lambda0: 3.0
+lambda1: 0.2
+lambda2: 0.02
+learn_lambda0: 0
+learn_lambda1: 1
+learn_lambda2: 1
+
+# Dictionary initialization
+D_init_file_path: 'data/dict_dct_256_1024.mat'
+
+# Dataset configurations
+## Moving mnist dataset
+moving_mnist_path: 'data/moving_mnist/mnist_test_seq_16.npy'
+width: 16
+height: 16
+
+## Ucsd dataset
+ucsd_path: 'data/preprocessed/UCSD_Anomaly_Dataset.v1p2'
+
+## Shanghaitech path (preprocessed path)
+shanghaitech_loader_base_path: 'data/preprocessed/'
